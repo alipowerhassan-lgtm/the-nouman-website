@@ -1,0 +1,395 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nimis Agency | Premium Solutions</title>
+    <!-- Bootstrap 5 -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css">
+    <style>
+        body { background-color: #f8f9fa; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; }
+        .hero-section { background-color: #111; color: #fff; padding: 100px 0; }
+        .section-title { font-weight: 800; text-transform: uppercase; letter-spacing: 2px; margin-bottom: 40px; color: #111; }
+        .border-teal { border-color: #20c997 !important; }
+        .text-teal { color: #20c997 !important; }
+        .btn-teal { background-color: #20c997; color: #000; font-weight: bold; }
+        .btn-teal:hover { background-color: #17a57c; color: #fff; }
+        .progress-bar-custom { background-color: #20c997; }
+        .coming-soon-bar { background: linear-gradient(90deg, #ff8a00, #e52e71); color: white; padding: 20px 0; font-weight: bold; font-size: 1.2rem; }
+        .future-dev-bar { background-color: #20c997; color: #111; padding: 20px 0; font-weight: bold; font-size: 1.2rem; }
+        .service-stat-bar { background-color: #111; color: #fff; padding: 30px 0; }
+        .hover-lift { transition: transform 0.3s ease, box-shadow 0.3s ease; }
+        .hover-lift:hover { transform: translateY(-5px); box-shadow: 0 1rem 3rem rgba(0,0,0,.15)!important; }
+        .ceo-img { width: 220px; height: 220px; object-fit: cover; border: 5px solid #20c997; border-radius: 50%; box-shadow: 0 10px 30px rgba(32, 201, 151, 0.3); }
+        .portfolio-img { height: 250px; object-fit: cover; border-radius: 10px; transition: transform 0.3s; }
+        .portfolio-img:hover { transform: scale(1.05); }
+        .nav-link { cursor: pointer; } 
+    </style>
+</head>
+<body>
+
+    <!-- Navigation Bar -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top shadow">
+        <div class="container">
+            <a class="navbar-brand fw-bold fs-4" onclick="switchTab('home')">NIMIS AGENCY</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+                <ul class="navbar-nav align-items-center">
+                    <li class="nav-item"><a class="nav-link text-teal fw-bold" id="nav-home" onclick="switchTab('home')">Home / Services</a></li>
+                    <li class="nav-item"><a class="nav-link" id="nav-journey" onclick="switchTab('journey')">My Journey</a></li>
+                    <li class="nav-item"><a class="nav-link" id="nav-skills" onclick="switchTab('skills')">Fiverr Skills</a></li>
+                    <li class="nav-item"><a class="nav-link" id="nav-portfolio" onclick="switchTab('portfolio')">Portfolio</a></li>
+                    <li class="nav-item"><a class="nav-link" id="nav-contact" onclick="switchTab('contact')">Contact</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- ============================================== -->
+    <!-- SECTION 1: HOME & SERVICES -->
+    <!-- ============================================== -->
+    <div id="home" class="tab-section">
+        <header class="hero-section text-center shadow">
+            <div class="container">
+                <h1 class="display-3 fw-bold mb-3">Welcome to Nimis Agency</h1>
+                <p class="lead text-light mb-4 fs-4">Your premium destination for content, management, and digital success.</p>
+            </div>
+        </header>
+
+        <div class="future-dev-bar text-center shadow-sm">
+            <div class="container"><i class="bi bi-rocket-takeoff-fill me-2"></i> FUTURE DEVELOPMENT PHASE INITIALIZING... EXCITING UPGRADES ON THE HORIZON!</div>
+        </div>
+
+        <section class="container py-5 mt-4">
+            <h2 class="text-center section-title">Our Premium Services</h2>
+            <div class="row g-4 justify-content-center">
+                <div class="col-md-4">
+                    <div class="card h-100 shadow-sm border-0 hover-lift text-center p-4">
+                        <i class="bi bi-share-fill fs-1 text-primary mb-3"></i>
+                        <h4 class="fw-bold">Social Media Manager</h4>
+                        <p class="text-muted">Expert handling of your social profiles to grow your audience and engagement.</p>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card h-100 shadow-sm border-0 hover-lift text-center p-4">
+                        <i class="bi bi-film fs-1 text-danger mb-3"></i>
+                        <h4 class="fw-bold">Video Editing</h4>
+                        <p class="text-muted">High-retention, professional video edits with dynamic cuts and effects.</p>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card h-100 shadow-sm border-0 hover-lift text-center p-4">
+                        <i class="bi bi-pencil-square fs-1 text-success mb-3"></i>
+                        <h4 class="fw-bold">Content Creation</h4>
+                        <p class="text-muted">Crafting compelling, original content tailored for your target demographic.</p>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card h-100 shadow-sm border-0 hover-lift text-center p-4">
+                        <i class="bi bi-controller fs-1 text-warning mb-3"></i>
+                        <h4 class="fw-bold">Game Testing</h4>
+                        <p class="text-muted">Rigorous bug tracking and quality assurance for pre-release builds.</p>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card h-100 shadow-sm border-0 hover-lift text-center p-4">
+                        <i class="bi bi-record-circle-fill fs-1 text-info mb-3"></i>
+                        <h4 class="fw-bold">Gameplay Recording</h4>
+                        <p class="text-muted">High-definition, lag-free gameplay capture for YouTube or streaming.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <div class="coming-soon-bar text-center shadow mt-5">
+            <div class="container"><i class="bi bi-book-half me-2"></i> NIMIS AGENCY COURSES — COMING SOON! <i class="bi bi-hourglass-split ms-2"></i></div>
+        </div>
+    </div>
+
+    <!-- ============================================== -->
+    <!-- SECTION 2: MY JOURNEY -->
+    <!-- ============================================== -->
+    <div id="journey" class="tab-section d-none">
+        <header class="bg-dark text-white text-center py-5 shadow">
+            <h1 class="display-4 fw-bold">The CEO Journey</h1>
+        </header>
+        
+        <section class="container py-5 text-center mt-4">
+            <img src="ceo.jpg.jpeg" alt="CEO" class="ceo-img mb-4">
+            <h2 class="section-title">Turning Ideas Into Reality</h2>
+            <p class="lead w-75 mx-auto mt-3 text-secondary">
+                Starting from the ground up, I built Nimis Agency to deliver top-tier digital solutions. With a focus on real estate, sales strategy, and high-end web presence, my journey has always been about turning ideas into profitable realities.
+            </p>
+        </section>
+
+        <div class="service-stat-bar text-center shadow my-5">
+            <div class="container">
+                <div class="row">
+                    <div class="col-md-4"><h3 class="fw-bold text-teal">100+</h3><p class="mb-0">Projects Completed</p></div>
+                    <div class="col-md-4"><h3 class="fw-bold text-teal">24/7</h3><p class="mb-0">Client Support</p></div>
+                    <div class="col-md-4"><h3 class="fw-bold text-teal">5-Star</h3><p class="mb-0">Rated Service</p></div>
+                </div>
+            </div>
+        </div>
+
+        <section class="container py-5 mb-5 bg-white shadow-sm rounded p-5 border-top border-teal border-5">
+            <h3 class="text-center fw-bold mb-4">My Professional Methods</h3>
+            <div class="row g-4">
+                <div class="col-md-4 text-center">
+                    <i class="bi bi-bullseye fs-1 text-primary"></i>
+                    <h5 class="fw-bold mt-2">Data-Driven Strategy</h5>
+                    <p class="text-muted">Every decision and content piece is backed by analytics to ensure maximum reach.</p>
+                </div>
+                <div class="col-md-4 text-center">
+                    <i class="bi bi-lightning-charge-fill fs-1 text-warning"></i>
+                    <h5 class="fw-bold mt-2">Agile Execution</h5>
+                    <p class="text-muted">Rapid turnaround times without sacrificing the premium quality of the final product.</p>
+                </div>
+                <div class="col-md-4 text-center">
+                    <i class="bi bi-shield-check fs-1 text-success"></i>
+                    <h5 class="fw-bold mt-2">Quality Assurance</h5>
+                    <p class="text-muted">Rigorous testing and review phases before any project is delivered to the client.</p>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <!-- ============================================== -->
+    <!-- SECTION 3: FIVERR SKILLS -->
+    <!-- ============================================== -->
+    <div id="skills" class="tab-section d-none">
+        <header class="bg-dark text-white text-center py-5 shadow">
+            <h1 class="display-4 fw-bold">Professional Skills</h1>
+        </header>
+        <section class="container py-5 mt-4 mb-5">
+            <div class="row justify-content-center">
+                <div class="col-md-8 bg-white p-5 rounded shadow-lg border-top border-teal border-5">
+                    <h3 class="mb-4 fw-bold text-center"><i class="bi bi-stars text-warning"></i> Technical Proficiency</h3>
+                    <div class="mb-4">
+                        <div class="d-flex justify-content-between fw-bold fs-5 mb-1"><span>WordPress Development</span><span>95%</span></div>
+                        <div class="progress" style="height: 15px;"><div class="progress-bar progress-bar-custom progress-bar-striped progress-bar-animated" style="width: 95%;"></div></div>
+                    </div>
+                    <div class="mb-4">
+                        <div class="d-flex justify-content-between fw-bold fs-5 mb-1"><span>Photo Retouching & Editing</span><span>90%</span></div>
+                        <div class="progress" style="height: 15px;"><div class="progress-bar progress-bar-custom progress-bar-striped progress-bar-animated" style="width: 90%;"></div></div>
+                    </div>
+                    <div class="mb-4">
+                        <div class="d-flex justify-content-between fw-bold fs-5 mb-1"><span>Gameplay & Video Editing</span><span>88%</span></div>
+                        <div class="progress" style="height: 15px;"><div class="progress-bar progress-bar-custom progress-bar-striped progress-bar-animated" style="width: 88%;"></div></div>
+                    </div>
+                    <div class="mb-4">
+                        <div class="d-flex justify-content-between fw-bold fs-5 mb-1"><span>Sales & Real Estate Marketing</span><span>92%</span></div>
+                        <div class="progress" style="height: 15px;"><div class="progress-bar bg-primary progress-bar-striped progress-bar-animated" style="width: 92%;"></div></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <!-- ============================================== -->
+    <!-- SECTION 4: PORTFOLIO -->
+    <!-- ============================================== -->
+    <div id="portfolio" class="tab-section d-none">
+        <header class="bg-dark text-white text-center py-5 shadow">
+            <h1 class="display-4 fw-bold">Masterpieces</h1>
+        </header>
+        <section class="container py-5 mt-4 mb-5">
+            <div class="row g-4">
+                <div class="col-md-4">
+                    <div class="card shadow-sm border-0 h-100">
+                        <img src="wordpress.jpeg.jpg" class="card-img-top portfolio-img" alt="WordPress Service">
+                        <div class="card-body">
+                            <h5 class="fw-bold text-teal">WordPress Mastery</h5>
+                            <p class="text-muted small">High-converting, fully customized responsive websites built specifically for scale and SEO optimization.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card shadow-sm border-0 h-100">
+                        <img src="retouch.jpeg.jpg" class="card-img-top portfolio-img" alt="Photo Retouching">
+                        <div class="card-body">
+                            <h5 class="fw-bold text-teal">Professional Retouching</h5>
+                            <p class="text-muted small">High-end image enhancement, color grading, and product retouching to elevate your brand's visuals.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card shadow-sm border-0 h-100">
+                        <img src="gameplay.jpeg.jpg" class="card-img-top portfolio-img" alt="Gameplay Editing">
+                        <div class="card-body">
+                            <h5 class="fw-bold text-teal">Gameplay & Video Edits</h5>
+                            <p class="text-muted small">Dynamic video editing, engaging cuts, and high-quality 4K gameplay capture for YouTube and streamers.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <h4 class="fw-bold text-center mt-5 pt-3 mb-4">Recent Projects</h4>
+            <div class="row g-4">
+                <div class="col-6 col-md-3 text-center">
+                    <img src="thumb1.jpeg" class="img-fluid rounded shadow-sm hover-lift mb-3" alt="Work 1">
+                    <p class="fw-semibold text-secondary">Social Media Campaign</p>
+                </div>
+                <div class="col-6 col-md-3 text-center">
+                    <img src="thumb 2.jpeg" class="img-fluid rounded shadow-sm hover-lift mb-3" alt="Work 2">
+                    <p class="fw-semibold text-secondary">Real Estate UI Design</p>
+                </div>
+                <div class="col-6 col-md-3 text-center">
+                    <img src="thumb 3.jpeg" class="img-fluid rounded shadow-sm hover-lift mb-3" alt="Work 3">
+                    <p class="fw-semibold text-secondary">YouTube Thumbnail</p>
+                </div>
+                <div class="col-6 col-md-3 text-center">
+                    <img src="thumb 4.jpeg" class="img-fluid rounded shadow-sm hover-lift mb-3" alt="Work 4">
+                    <p class="fw-semibold text-secondary">Gameplay Highlight Reel</p>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <!-- ============================================== -->
+    <!-- SECTION 5: CONTACT - OPEN WORLDWIDE -->
+    <!-- ============================================== -->
+    <div id="contact" class="tab-section d-none">
+        <header class="bg-dark text-white text-center py-5 shadow">
+            <h1 class="display-4 fw-bold">Secure Contact</h1>
+        </header>
+        <section class="container py-5 my-5 bg-white rounded shadow-lg p-5 border-top border-teal border-5">
+            <h2 class="text-center fw-bold mb-3">Application Form</h2>
+            <p class="text-center text-teal fw-bold mb-5"><i class="bi bi-globe2"></i> Open Worldwide — We Accept Clients From Any Country!</p>
+            
+            <div class="row align-items-center">
+                <div class="col-md-5 text-center mb-4 mb-md-0">
+                    <img src="contact-card.jpeg.png" class="img-fluid rounded shadow hover-lift" alt="Contact Card">
+                </div>
+                <div class="col-md-7">
+                    <form id="custom-contact-form" class="text-start">
+                        <div class="row g-3">
+                            <div class="col-md-6">
+                                <label class="form-label fw-semibold">Full Name</label>
+                                <input type="text" id="name" class="form-control" required>
+                            </div>
+                            <div class="col-md-6">
+                                <label class="form-label fw-semibold">Phone Number</label>
+                                <input type="tel" id="phone" class="form-control" required>
+                            </div>
+                            <div class="col-md-6">
+                                <label class="form-label fw-semibold">Street Address / Area</label>
+                                <input type="text" id="address" class="form-control" placeholder="Enter your city and country" required>
+                            </div>
+                            <div class="col-md-6">
+                                <label class="form-label fw-semibold">Service Needed</label>
+                                <select id="purpose" class="form-select border-teal" required>
+                                    <option value="" disabled selected>Select a Service...</option>
+                                    <option value="Social Media Manager">Social Media Manager</option>
+                                    <option value="Video Editing">Video Editing</option>
+                                    <option value="Content Creation">Content Creation</option>
+                                    <option value="Game Testing">Game Testing</option>
+                                    <option value="Gameplay Recording">Gameplay Recording</option>
+                                    <option value="Other">Other / Custom Request</option>
+                                </select>
+                            </div>
+                            <div class="col-12">
+                                <label class="form-label fw-semibold">Message</label>
+                                <textarea id="message" class="form-control" rows="3" required></textarea>
+                            </div>
+                            <div class="col-12 mt-4">
+                                <button type="submit" class="btn btn-teal w-100 py-3 fs-5 shadow-sm">Submit to Nimis Agency</button>
+                            </div>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <!-- ============================================== -->
+    <!-- UNIVERSAL FOOTER -->
+    <!-- ============================================== -->
+    <footer class="bg-dark text-white pt-5 pb-3 mt-0 shadow-lg border-top border-teal border-5">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-4 mb-4">
+                    <h4 class="fw-bold text-teal mb-3">NIMIS AGENCY</h4>
+                    <p class="text-secondary pe-lg-4">Delivering premium web solutions, high-retention content, and expert management to scale your brand rapidly.</p>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <h5 class="fw-bold mb-3">Get In Touch</h5>
+                    <ul class="list-unstyled text-secondary">
+                        <li class="mb-2"><i class="bi bi-geo-alt-fill text-teal me-2 fs-5"></i> Rawalpindi, Pakistan</li>
+                        <li class="mb-2"><i class="bi bi-envelope-fill text-teal me-2 fs-5"></i> admin@nimisagency.com</li>
+                        <li class="mb-2"><i class="bi bi-telephone-fill text-teal me-2 fs-5"></i> 03498924334</li>
+                    </ul>
+                </div>
+            </div>
+            <hr class="border-secondary mb-4">
+            <div class="text-center">
+                <p class="mb-0 text-secondary">&copy; 2026 Nimis Agency. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- MAGIC JAVASCRIPT: Handles Tabs & Formspree Contact Form - OPEN WORLDWIDE -->
+    <script>
+        // Tab Switching Logic
+        function switchTab(tabId) {
+            const sections = document.querySelectorAll('.tab-section');
+            sections.forEach(sec => sec.classList.add('d-none'));
+            
+            const navLinks = document.querySelectorAll('.nav-link');
+            navLinks.forEach(link => {
+                link.classList.remove('text-teal', 'fw-bold');
+            });
+
+            document.getElementById(tabId).classList.remove('d-none');
+            document.getElementById('nav-' + tabId).classList.add('text-teal', 'fw-bold');
+            window.scrollTo(0, 0);
+        }
+
+        // FORMSPREE CONTACT FORM - Serverless, Direct to Client's Email - OPEN WORLDWIDE
+        document.getElementById('custom-contact-form').addEventListener('submit', async function(event) {
+            event.preventDefault(); 
+
+            const submitBtn = event.target.querySelector('button[type="submit"]');
+            submitBtn.innerText = 'Sending Directly to Nimis Agency...';
+
+            const leadData = {
+                name: document.getElementById('name').value,
+                phone: document.getElementById('phone').value,
+                address: document.getElementById('address').value, 
+                service: document.getElementById('purpose').value, 
+                message: document.getElementById('message').value
+            };
+
+            try {
+                // 🔥 YOUR FORMSPREE LINK IS NOW LIVE 🔥
+                const response = await fetch('https://formspree.io/f/xgodekog', {
+                    method: 'POST',
+                    headers: { 
+                        'Accept': 'application/json',
+                        'Content-Type': 'application/json' 
+                    },
+                    body: JSON.stringify(leadData)
+                });
+
+                if (response.ok) {
+                    alert('Success! Your application has been sent directly to Nimis Agency.');
+                    event.target.reset(); 
+                } else {
+                    alert('Oops! There was a problem sending your form. Please try again.');
+                }
+            } catch (error) {
+                console.error(error);
+                alert('Connection Error! Please check your internet connection and try again.');
+            } finally {
+                submitBtn.innerText = 'Submit to Nimis Agency';
+            }
+        });
+    </script>
+</body>
+</html>
